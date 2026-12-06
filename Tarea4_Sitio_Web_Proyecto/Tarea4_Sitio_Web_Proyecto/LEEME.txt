@@ -1,0 +1,22 @@
+TAREA 4 - SITIO WEB INTERACTIVO DEL PROYECTO
+
+Proyecto: En la tierra como en el infierno
+Autor: Juan Diego Alejandro Traslaviña
+Curso: Diseño Interactivo - UNAD - Código 213030
+
+CÓMO ABRIR
+1. Descomprima todo el paquete en una carpeta.
+2. Abra index.html en un navegador actualizado (Chrome, Edge o Firefox).
+3. La web es estática y no requiere instalar dependencias ni conectarse a internet.
+
+CONTENIDO
+- index.html: sitio de una sola página con navegación, secciones, galería interactiva, línea de proceso y mapa mental.
+- styles.css: estilos adaptables a móvil, tableta y escritorio.
+- script.js: menú móvil, galería ampliable, tabs y acordeón.
+- assets/: capturas originales obtenidas del documento de la Tarea 3 y mapa mental vectorial/PNG.
+
+PUBLICACIÓN
+El paquete está listo para publicar en GitHub Pages, Netlify, Cloudflare Pages o un hosting institucional. No se incluye enlace público porque no se ha publicado desde una cuenta del estudiante. Una vez publicado, sustituya el marcador de enlace en el documento de entrega por la URL real.
+
+ALCANCE Y EVIDENCIA
+El material compartido identifica el proyecto como videojuego de plataformas 2D. La documentación no inventa una sinopsis narrativa ni resultados de pruebas de usuarios que no aparezcan en los archivos. La función de los objetos circulares y la demo descargable deben confirmarse/aportarse desde una build ejecutable.

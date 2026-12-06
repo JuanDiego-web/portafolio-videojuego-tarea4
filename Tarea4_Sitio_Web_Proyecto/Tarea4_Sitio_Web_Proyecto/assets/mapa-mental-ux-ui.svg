@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1260" viewBox="0 0 1800 1260" role="img" aria-labelledby="title desc">
+<title id="title">Mapa mental: UX/UI aplicado al diseño web</title>
+<desc id="desc">Mapa mental con seis ramas: experiencia de usuario, interfaz de usuario, arquitectura de información, interacción, diseño responsivo y evaluación de usabilidad.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1522"/><stop offset="1" stop-color="#172b34"/></linearGradient>
+ <linearGradient id="center" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#020617" flood-opacity=".38"/></filter>
+</defs>
+<rect width="1800" height="1260" rx="34" fill="url(#bg)"/>
+<g opacity=".10" fill="none" stroke="#dbeafe"><circle cx="900" cy="600" r="440"/><circle cx="900" cy="600" r="520"/></g>
+<text x="900" y="72" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="700">MAPA MENTAL · DISEÑO UX/UI APLICADO AL SITIO WEB</text>
+<text x="900" y="112" text-anchor="middle" fill="#b6c7d8" font-family="Arial,sans-serif" font-size="19">Conceptos para comunicar el videojuego “En la tierra como en el infierno”</text>
+<!-- Branch connections -->
+<g fill="none" stroke-width="9" stroke-linecap="round" opacity=".9">
+ <path d="M900 600 C790 485 640 350 440 285" stroke="#45c4b0"/>
+ <path d="M900 600 C900 450 900 330 900 260" stroke="#8b9dff"/>
+ <path d="M900 600 C1030 470 1180 355 1370 290" stroke="#f59e0b"/>
+ <path d="M900 600 C770 710 640 850 450 920" stroke="#fb7185"/>
+ <path d="M900 600 C900 760 900 860 900 970" stroke="#60a5fa"/>
+ <path d="M900 600 C1045 720 1180 850 1370 925" stroke="#c084fc"/>
+</g>
+<!-- Central node -->
+<g filter="url(#shadow)"><rect x="680" y="510" width="440" height="180" rx="34" fill="url(#center)" stroke="#c4b5fd" stroke-width="3"/></g>
+<text x="900" y="570" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700">DISEÑO UX/UI</text>
+<text x="900" y="610" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22">SITIO WEB DEL VIDEOJUEGO</text>
+<text x="900" y="650" text-anchor="middle" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="17">Utilidad · claridad · coherencia</text>
+<!-- Branch cards -->
+<g font-family="Arial,sans-serif" filter="url(#shadow)">
+ <!-- UX -->
+ <rect x="100" y="180" width="510" height="245" rx="24" fill="#102f31" stroke="#45c4b0" stroke-width="3"/>
+ <text x="135" y="225" fill="#75ead5" font-size="27" font-weight="700">1. EXPERIENCIA DE USUARIO (UX)</text>
+ <text x="140" y="273" fill="#f1f5f9" font-size="21">• Necesidades y expectativas</text>
+ <text x="140" y="313" fill="#f1f5f9" font-size="21">• Facilidad para encontrar información</text>
+ <text x="140" y="353" fill="#f1f5f9" font-size="21">• Flujo claro desde inicio hasta galería</text>
+ <text x="140" y="393" fill="#f1f5f9" font-size="21">• Contenido útil para el visitante</text>
+ <!-- IA -->
+ <rect x="650" y="155" width="500" height="235" rx="24" fill="#20284b" stroke="#8b9dff" stroke-width="3"/>
+ <text x="685" y="200" fill="#b7c2ff" font-size="27" font-weight="700">2. ARQUITECTURA DE INFORMACIÓN</text>
+ <text x="690" y="248" fill="#f1f5f9" font-size="21">• Secciones agrupadas por propósito</text>
+ <text x="690" y="288" fill="#f1f5f9" font-size="21">• Menú y etiquetas comprensibles</text>
+ <text x="690" y="328" fill="#f1f5f9" font-size="21">• Jerarquía y orden del contenido</text>
+ <text x="690" y="368" fill="#f1f5f9" font-size="21">• Rutas de navegación previsibles</text>
+ <!-- UI -->
+ <rect x="1190" y="180" width="510" height="245" rx="24" fill="#382b1a" stroke="#f59e0b" stroke-width="3"/>
+ <text x="1225" y="225" fill="#fcd34d" font-size="27" font-weight="700">3. INTERFAZ DE USUARIO (UI)</text>
+ <text x="1230" y="273" fill="#f1f5f9" font-size="21">• Jerarquía visual y legibilidad</text>
+ <text x="1230" y="313" fill="#f1f5f9" font-size="21">• Paleta, tipografía e iconografía</text>
+ <text x="1230" y="353" fill="#f1f5f9" font-size="21">• Consistencia de botones y tarjetas</text>
+ <text x="1230" y="393" fill="#f1f5f9" font-size="21">• Contraste y estados visibles</text>
+ <!-- Interaction -->
+ <rect x="100" y="815" width="510" height="255" rx="24" fill="#3a202b" stroke="#fb7185" stroke-width="3"/>
+ <text x="135" y="860" fill="#fda4af" font-size="27" font-weight="700">4. INTERACCIÓN</text>
+ <text x="140" y="908" fill="#f1f5f9" font-size="21">• Acciones con respuesta reconocible</text>
+ <text x="140" y="948" fill="#f1f5f9" font-size="21">• Galería ampliable y navegación</text>
+ <text x="140" y="988" fill="#f1f5f9" font-size="21">• Retroalimentación y estados activos</text>
+ <text x="140" y="1028" fill="#f1f5f9" font-size="21">• Controles accesibles por teclado</text>
+ <!-- Responsive -->
+ <rect x="650" y="895" width="500" height="240" rx="24" fill="#182f4a" stroke="#60a5fa" stroke-width="3"/>
+ <text x="685" y="940" fill="#93c5fd" font-size="27" font-weight="700">5. DISEÑO RESPONSIVO</text>
+ <text x="690" y="988" fill="#f1f5f9" font-size="21">• Adaptación móvil y escritorio</text>
+ <text x="690" y="1028" fill="#f1f5f9" font-size="21">• Rejillas y tamaños flexibles</text>
+ <text x="690" y="1068" fill="#f1f5f9" font-size="21">• Imágenes optimizadas</text>
+ <text x="690" y="1108" fill="#f1f5f9" font-size="21">• Contraste, alt y foco visible</text>
+ <!-- Testing -->
+ <rect x="1190" y="815" width="510" height="255" rx="24" fill="#322449" stroke="#c084fc" stroke-width="3"/>
+ <text x="1225" y="860" fill="#d8b4fe" font-size="27" font-weight="700">6. USABILIDAD Y MEJORA</text>
+ <text x="1230" y="908" fill="#f1f5f9" font-size="21">• Pruebas con personas usuarias</text>
+ <text x="1230" y="948" fill="#f1f5f9" font-size="21">• Tareas, errores y tiempos</text>
+ <text x="1230" y="988" fill="#f1f5f9" font-size="21">• Hallazgos y priorización</text>
+ <text x="1230" y="1028" fill="#f1f5f9" font-size="21">• Iteración y nueva verificación</text>
+</g>
+<text x="900" y="1205" text-anchor="middle" fill="#9fb0c2" font-family="Arial,sans-serif" font-size="16">Elaboración propia con base en la guía Tarea 4 y las referencias del curso Diseño Interactivo (UNAD, 2026).</text>
+</svg>
